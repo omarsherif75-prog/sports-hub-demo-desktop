@@ -1,0 +1,82 @@
+import { buildCoachRoute } from "../../utils/routes.js";
+
+const now = "2026-06-01T00:00:00.000Z";
+const sourceNote = "Fictional placeholder content for Mariposa demo";
+
+const createCoach = ({ id, slug, name, role, tags = [], displayOrder, isFeatured }) => ({
+  id,
+  slug,
+  name,
+  role,
+  sport: "Boxing",
+  tags: tags.map((label, index) => ({
+    id: `${id}_tag_${String(label).toLowerCase().replace(/[^a-z0-9]+/g, "_")}`,
+    label,
+    content_status: "demo",
+    approval_status: "not_required",
+    admin_publish_status: "published",
+    visibility_level: "preview_only",
+    display_order: (index + 1) * 10,
+    is_featured: false,
+    source_note: sourceNote,
+    internal_note: "Replace with approved coach tag data later.",
+  })),
+  route: buildCoachRoute(slug),
+  owner_type: "gym",
+  owner_id: "gym_mariposa",
+  section_id: "coaches",
+  content_status: "demo",
+  approval_status: "not_required",
+  admin_publish_status: "published",
+  visibility_level: "preview_only",
+  status_reason: "Demo coach placeholder",
+  display_order: displayOrder,
+  is_featured: isFeatured,
+  source_note: sourceNote,
+  internal_note: "Replace with approved coach data later.",
+  created_at: now,
+  updated_at: now,
+  created_by: "system_demo",
+  updated_by: "system_demo",
+  locale: "en",
+  metadata: { isPlaceholder: true },
+});
+
+export const demoCoaches = [
+  createCoach({
+    id: "coach_thomas_keller",
+    slug: "thomas-keller",
+    name: "Thomas Keller",
+    role: "Head Coach",
+    tags: ["Boxing", "Training", "Development"],
+    displayOrder: 10,
+    isFeatured: true,
+  }),
+  createCoach({
+    id: "coach_daniel_vogt",
+    slug: "daniel-vogt",
+    name: "Daniel Vogt",
+    role: "Boxing Coach",
+    tags: ["Boxing", "Technique", "Training"],
+    displayOrder: 20,
+    isFeatured: true,
+  }),
+  createCoach({
+    id: "coach_erik_schneider",
+    slug: "erik-schneider",
+    name: "Erik Schneider",
+    role: "S&C Coach",
+    tags: ["Strength", "Conditioning", "Development"],
+    displayOrder: 30,
+    isFeatured: false,
+  }),
+  createCoach({
+    id: "coach_jonas_weber",
+    slug: "jonas-weber",
+    name: "Jonas Weber",
+    role: "Assistant Coach",
+    tags: ["Boxing", "Support", "Training"],
+    displayOrder: 40,
+    isFeatured: false,
+  }),
+];

@@ -1,0 +1,60 @@
+:root {
+  --color-brand-red: #d71920;
+  --color-black: #090909;
+  --color-dark-gray: #242424;
+  --color-hero-black: #12100f;
+  --color-hero-ink: #1c1715;
+  --color-light-background: #f5f4f1;
+  --color-card-background: #ffffff;
+  --color-text-primary: #111111;
+  --color-text-muted: #686868;
+  --color-border: #dedede;
+  --color-success-green: #138a45;
+  --color-danger-red: #c51f2b;
+
+  --shadow-card: 0 10px 24px rgba(17, 17, 17, 0.07);
+  --shadow-raised: 0 20px 60px rgba(17, 17, 17, 0.14);
+  --shadow-focus: 0 0 0 3px rgba(215, 25, 32, 0.2);
+
+  --radius-small: 4px;
+  --radius-card: 8px;
+  --radius-pill: 999px;
+
+  --font-base: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --type-hero-title: clamp(3.15rem, 4.85vw, 5.15rem);
+  --type-section-title: clamp(1.45rem, 2vw, 2rem);
+  --type-card-title: 1.05rem;
+  --type-body: 1rem;
+  --type-small-note: 0.875rem;
+
+  --platform-canvas-max-width: 1800px;
+  --platform-grid-columns: repeat(12, minmax(0, 1fr));
+  --platform-grid-gap: clamp(0.75rem, 1.2vw, 1.25rem);
+  --page-max-width: var(--platform-canvas-max-width);
+  --page-gutter: clamp(24px, 2.4vw, 48px);
+  --home-content-max-width: var(--platform-canvas-max-width);
+  --site-header-position: static;
+  --site-header-background: #ffffff;
+  --site-header-border-color: var(--color-border);
+  --site-header-shadow: none;
+  --nav-active-background: rgba(215, 25, 32, 0.08);
+  --nav-active-border: rgba(215, 25, 32, 0.34);
+  --nav-active-color: var(--color-brand-red);
+  --route-placeholder-padding-block: clamp(0.85rem, 1.8vw, 1.25rem);
+  --route-coming-soon-min-height: 260px;
+  --section-gap: clamp(0.55rem, 1.4vw, 0.9rem);
+  --profile-section-padding-block: clamp(0.95rem, 2vw, 1.65rem);
+  --profile-overview-padding-block: clamp(0.95rem, 2vw, 1.35rem);
+  --profile-preview-padding-block: clamp(0.85rem, 1.8vw, 1.35rem);
+  --profile-coaches-padding-block: clamp(0.75rem, 1.6vw, 1.2rem);
+  --profile-club-padding-block: clamp(0.7rem, 1.4vw, 1rem);
+  --sponsor-footer-margin-top: 0.65rem;
+  --sponsor-footer-padding: 1.2rem;
+  --sponsor-footer-gap: 0.9rem;
+  --card-gap: 1rem;
+  --card-padding: 1rem;
+  --hero-min-height: 430px;
+  --hero-logo-size: 154px;
+}

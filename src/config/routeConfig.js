@@ -1,0 +1,18 @@
+export const routeConfig = {
+  home: "/",
+  gymsDirectory: "/gyms",
+  gymProfileBase: "/gyms",
+  athletesDirectory: "/athletes",
+  athleteProfileBase: "/athletes",
+  coachProfileBase: "/coaches",
+  mediaBase: "/media",
+  eventsDirectory: "/events",
+  eventFightCard: "/events/fight-card",
+  eventFeaturedAthletes: "/events/featured-athletes",
+  eventParticipatingGyms: "/events/participating-gyms",
+  highlightsDirectory: "/highlights",
+  replaysDirectory: "/replays",
+  opportunitiesDirectory: "/opportunities",
+  join: "/join",
+  login: "/login",
+};
