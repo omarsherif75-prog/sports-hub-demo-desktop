@@ -5,6 +5,7 @@ function EventCard({ event, isSelected, onSelect }) {
   const cardStyle = {
     "--event-card-image": `url(${cardImage})`,
   };
+  const statusClassName = event.statusLabel.replace(/\s+/g, "-").toLowerCase();
 
   return (
     <button
@@ -14,16 +15,15 @@ function EventCard({ event, isSelected, onSelect }) {
       style={cardStyle}
       type="button"
     >
-      <span className="event-card__media" aria-hidden="true" />
-      <span className="event-card__body">
-        <span className="event-card__topline">
-          <span className={`events-status-badge events-status-badge--${event.statusLabel.replace(/\s+/g, "-").toLowerCase()}`}>
-            {event.statusLabel}
-          </span>
-          <span>{event.dateTime.cardDate}</span>
-          {isSelected ? <span className="event-card__selected">Selected</span> : null}
+      <span className="event-card__media">
+        <span className={`events-status-badge events-status-badge--${statusClassName}`}>
+          {event.statusLabel}
         </span>
+        {isSelected ? <span className="event-card__selected">Selected</span> : null}
+      </span>
+      <span className="event-card__body">
         <strong>{event.title}</strong>
+        <span className="event-card__date">{event.dateTime.cardDate}</span>
         <span className="event-card__location">{event.locationLabel}</span>
       </span>
     </button>

@@ -116,8 +116,7 @@ export const homePageConfig = {
           name: "Mariposa Boxing Club",
           profileLabel: "Connected gym profile",
           location: "Munich, Germany",
-          description:
-            "Athletes, coaches, media, sponsors, and contact points in one profile.",
+          description: "Profile-ready hub for athletes, coaches, media, sponsors, and contact.",
           route: mariposaRoute,
           initials: "MB",
           actionLabel: labelsConfig.viewGymProfile,
@@ -128,8 +127,7 @@ export const homePageConfig = {
           name: "Second Demo Gym",
           profileLabel: "Gym profile slot",
           location: "Demo-safe placeholder",
-          description:
-            "A future gym can showcase athletes, coaches, media, and events here.",
+          description: "Future gym profile slot for athletes, coaches, media, and events.",
           route: routeConfig.gymsDirectory,
           initials: "DG",
           actionLabel: "Coming Soon",
@@ -140,8 +138,7 @@ export const homePageConfig = {
           name: "Third Demo Gym",
           profileLabel: "Gym profile slot",
           location: "Demo-safe placeholder",
-          description:
-            "A future connected gym can build visibility for its athletes and community.",
+          description: "Future club profile slot for athlete and community visibility.",
           route: routeConfig.gymsDirectory,
           initials: "DG",
           actionLabel: "Coming Soon",
@@ -149,7 +146,7 @@ export const homePageConfig = {
         },
       ],
     },
-    upcomingEvents: {
+    events: {
       title: "Events",
       action: { label: "View all", route: routeConfig.eventsDirectory },
       items: demoEvents,

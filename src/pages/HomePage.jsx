@@ -164,10 +164,10 @@ function GymCard({ gym }) {
         {imageSource ? <img src={imageSource} alt={imageAlt} /> : <span>{gym.initials}</span>}
       </div>
       <div className="home-gym-row__body">
-        <span>{gym.profileLabel || gym.badge}</span>
+        <span className="home-gym-row__label">{gym.profileLabel || gym.badge}</span>
         <h3>{gym.name}</h3>
-        <p>{gym.location}</p>
-        <small>{gym.description}</small>
+        <p className="home-gym-row__location">{gym.location}</p>
+        <small className="home-gym-row__description">{gym.description}</small>
         {gym.actionLabel ? (
           <strong className="home-gym-row__action">{gym.actionLabel}</strong>
         ) : null}
@@ -194,12 +194,14 @@ function EventCard({ event }) {
         )}
       </div>
       <div className="home-event-row__body">
-        <span className={`home-event-row__status home-event-row__status--${event.statusKey}`}>
-          {event.status}
-        </span>
         <h3>{event.title}</h3>
-        <span>{event.location}</span>
-        {event.dateLabel ? <p>{event.dateLabel}</p> : null}
+        <span className="home-event-row__location">{event.location}</span>
+        <div className="home-event-row__meta">
+          <span className={`home-event-row__status home-event-row__status--${event.statusKey}`}>
+            {event.status}
+          </span>
+          {event.dateLabel ? <p>{event.dateLabel}</p> : null}
+        </div>
       </div>
     </Element>
   );
@@ -231,9 +233,9 @@ function DiscoveryDashboard({ featured }) {
       </article>
 
       <article className="home-feature-panel home-feature-panel--events">
-        <PanelHeader title={featured.upcomingEvents.title} action={featured.upcomingEvents.action} />
+        <PanelHeader title={featured.events.title} action={featured.events.action} />
         <div className="home-stack-list">
-          {featured.upcomingEvents.items.map((event) => (
+          {featured.events.items.map((event) => (
             <EventCard event={event} key={event.id} />
           ))}
         </div>
