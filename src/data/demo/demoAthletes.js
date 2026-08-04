@@ -542,8 +542,8 @@ export const demoAthletes = [
         title: "Contact",
         actionLabel: "View contact",
         detailRoute: lukasBauerContactRoute,
-        actionRoute: routeConfig.opportunitiesDirectory,
-        socialFallbackRoute: routeConfig.opportunitiesDirectory,
+        actionRoute: routeConfig.contactRequest,
+        socialFallbackRoute: routeConfig.contactSocialLinks,
         contactSectionLabel: "Controlled Contact Layer",
         contactTitle: "Contact through Sports Hub",
         detailDescription:

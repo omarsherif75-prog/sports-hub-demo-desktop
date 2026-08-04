@@ -13,6 +13,8 @@ export const routeConfig = {
   highlightsDirectory: "/highlights",
   replaysDirectory: "/replays",
   opportunitiesDirectory: "/opportunities",
+  contactRequest: "/contact",
+  contactSocialLinks: "/contact/social-links",
   join: "/join",
   login: "/login",
 };

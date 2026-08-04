@@ -238,6 +238,32 @@ export const comingSoonPageConfig = {
     styleVariant: "route",
     showSponsorFooter: false,
   },
+  contactRequest: {
+    route: routeConfig.contactRequest,
+    contentTypeLabel: "Sports Hub Contact",
+    title: "Contact Requests Coming Soon",
+    description:
+      "Media, sponsorship, event, collaboration, and opportunity enquiries will be routed through a controlled Sports Hub contact layer, so athletes can be reached without publishing their private details.",
+    trustNote:
+      "Direct athlete contact details stay private until an approved contact workflow is active.",
+    buttonLabel: "Back to Lukas Bauer Contact",
+    buttonTarget: buildAthleteSectionRoute(lukasBauerSlug, "contact"),
+    styleVariant: "route",
+    showSponsorFooter: false,
+  },
+  contactSocialLinks: {
+    route: routeConfig.contactSocialLinks,
+    contentTypeLabel: "Sports Hub Contact",
+    title: "Social Profiles Coming Soon",
+    description:
+      "Approved social profile links for Instagram, TikTok, X, YouTube, and Facebook can appear here once an athlete confirms which profiles should be public.",
+    trustNote:
+      "Social links stay inactive until the athlete confirms them, so no unverified profile is ever linked.",
+    buttonLabel: "Back to Lukas Bauer Contact",
+    buttonTarget: buildAthleteSectionRoute(lukasBauerSlug, "contact"),
+    styleVariant: "route",
+    showSponsorFooter: false,
+  },
   joinSportsHub: {
     route: routeConfig.join,
     contentTypeLabel: "Sports Hub",
@@ -368,7 +394,7 @@ export const comingSoonPageConfig = {
   events: {
     route: buildGymSectionRoute(mariposaSlug, "events"),
     contentTypeLabel: "Gym Page",
-    title: "Upcoming Events Coming Soon",
+    title: "Events Coming Soon",
     description:
       "Upcoming fights, gym events, seminars, and competition dates can appear here once confirmed.",
     trustNote: confirmedGymPageTrustNote,
